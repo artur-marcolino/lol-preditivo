@@ -1,14 +1,14 @@
 {
-  "status": "failed",
-  "written": [],
+  "status": "ok",
+  "written": [
+    "oracles_elixir/matches/2026"
+  ],
   "unchanged": 0,
   "skipped": 12,
-  "errors": [
-    "2026: download falhou, versão anterior mantida (drive-usercontent: recebeu HTML em vez de CSV ('Google Drive - Quota exceeded'); drive-uc: recebeu HTML em vez de CSV ('Google Drive - Quota exceeded'); s3-antigo: HTTP 404)"
-  ],
+  "errors": [],
   "incomplete": false,
-  "started_at": "2026-11-30T14:03:35+00:00",
-  "finished_at": "2026-11-30T14:03:39+00:00",
+  "started_at": "2026-11-30T22:54:45+00:00",
+  "finished_at": "2026-11-30T22:54:49+00:00",
   "minutes": 0.1,
   "full": false,
   "years": null,
