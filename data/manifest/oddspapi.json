@@ -10,15 +10,25 @@
       "rows": 72,
       "updated_at": "2026-11-30T22:55:16+00:00"
     },
+    "oddspapi/calls/2026-12": {
+      "bytes": 6568,
+      "columns": 5,
+      "date_max": null,
+      "date_min": null,
+      "fingerprint": "7747166d5c04c62f3315ca8fa0942e7a9e38a80865140caf99434dc498c1eafd",
+      "path": "processed/oddspapi/calls/2026-12.parquet",
+      "rows": 8,
+      "updated_at": "2026-12-01T21:40:23+00:00"
+    },
     "oddspapi/fixtures/all": {
-      "bytes": 15963,
+      "bytes": 16359,
       "columns": 14,
-      "date_max": "2026-11-30T23:00:00+00:00",
+      "date_max": "2026-12-01T20:02:46+00:00",
       "date_min": "2026-11-14T19:40:00+00:00",
-      "fingerprint": "24e114d3662d2f2bc20c57d00ba16ee254548c34a84cf30099aa6a10665833b3",
+      "fingerprint": "f718698c1af52020ef0936539348d790a1c4e9e375b5fdd351d59ecead5214eb",
       "path": "processed/oddspapi/fixtures/all.parquet",
-      "rows": 20,
-      "updated_at": "2026-11-30T22:54:40+00:00"
+      "rows": 26,
+      "updated_at": "2026-12-01T21:39:48+00:00"
     },
     "oddspapi/historical_odds_raw/all": {
       "bytes": 306544,
@@ -33,14 +43,15 @@
   },
   "published": {
     "oddspapi/calls/2026-11": "8dd77dfe033c3f1bfec9c56c0fc8f773908d19c1ec01b7b42054862f6d8e9b63",
-    "oddspapi/fixtures/all": "24e114d3662d2f2bc20c57d00ba16ee254548c34a84cf30099aa6a10665833b3",
+    "oddspapi/calls/2026-12": "7747166d5c04c62f3315ca8fa0942e7a9e38a80865140caf99434dc498c1eafd",
+    "oddspapi/fixtures/all": "f718698c1af52020ef0936539348d790a1c4e9e375b5fdd351d59ecead5214eb",
     "oddspapi/historical_odds_raw/all": "9995abc1f62b565ab6bd28074fc82417ca5d587248d787855ca82f67168525a7"
   },
   "source": "oddspapi",
   "status": {
-    "last_attempt": "2026-11-30T22:55:16+00:00",
-    "last_success": "2026-11-30T22:55:16+00:00",
-    "message": "/historical-odds od184001743462146: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462146&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e; /historical-odds od184001743462143: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462143&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e; /historical-odds od184001743462139: 404 Client E",
+    "last_attempt": "2026-12-01T21:40:23+00:00",
+    "last_success": "2026-12-01T21:40:23+00:00",
+    "message": "/historical-odds od184000003316251: 403 Client Error: Forbidden for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184000003316251&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e; /historical-odds od184001743462148: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462148&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e; /historical-odds od184001743462147: 404 Client E",
     "status": "partial"
   }
 }
