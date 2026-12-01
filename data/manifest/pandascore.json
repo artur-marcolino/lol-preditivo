@@ -11,14 +11,14 @@
       "updated_at": "2026-11-23T13:19:12+00:00"
     },
     "pandascore/matches_past/all": {
-      "bytes": 12333542,
+      "bytes": 12333561,
       "columns": 26,
       "date_max": "2026-11-21T18:00:34+00:00",
       "date_min": "2014-06-01T14:00:00+00:00",
-      "fingerprint": "19d3e3d81afac9fc1c5ec410cc17cfd240f8ba005959f772d0a386786d98bf93",
+      "fingerprint": "5c7a2887b579c34d6849e89757bbc18ff10f2f98bcefa937a1a0797cde4c0a0c",
       "path": "processed/pandascore/matches_past/all.parquet",
       "rows": 48036,
-      "updated_at": "2026-11-30T23:04:34+00:00"
+      "updated_at": "2026-12-01T21:40:08+00:00"
     },
     "pandascore/matches_upcoming/all": {
       "bytes": 30490,
@@ -93,7 +93,7 @@
   },
   "published": {
     "pandascore/leagues/all": "2ec74a997495565643501287f9a59332ece52df38867f5467735ca2a4cfb7e22",
-    "pandascore/matches_past/all": "19d3e3d81afac9fc1c5ec410cc17cfd240f8ba005959f772d0a386786d98bf93",
+    "pandascore/matches_past/all": "5c7a2887b579c34d6849e89757bbc18ff10f2f98bcefa937a1a0797cde4c0a0c",
     "pandascore/matches_upcoming/all": "10623bdf551e3e28c63ef4b5e5e95ec3478d62cce64b618fb87838e52b528777",
     "pandascore/players/all": "0964eed5024e3f2f16f545e3be79e995e497d96d4ad8e7fbb56bb8ce773b3d44",
     "pandascore/series/all": "486a554fc937878253815febb7f5028873ad1199076469863779f3e5b923ae11",
@@ -104,8 +104,8 @@
   },
   "source": "pandascore",
   "status": {
-    "last_attempt": "2026-11-30T23:04:34+00:00",
-    "last_success": "2026-11-30T23:04:34+00:00",
+    "last_attempt": "2026-12-01T21:40:08+00:00",
+    "last_success": "2026-12-01T21:40:08+00:00",
     "message": "",
     "status": "ok"
   }
