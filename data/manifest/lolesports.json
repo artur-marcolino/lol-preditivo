@@ -53,24 +53,24 @@
       "updated_at": "2026-11-16T04:02:58+00:00"
     },
     "lolesports/standings_raw/all": {
-      "bytes": 660873,
+      "bytes": 660879,
       "columns": 3,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "13ac2b846dd33db12cb1ccfa940ba68b0e8f1def20864301a4c37361da8ce3e0",
+      "fingerprint": "739ebedd65dc957ebdf1fbde32d3f0d937b67ff82d5d057733d25da7659929d3",
       "path": "processed/lolesports/standings_raw/all.parquet",
       "rows": 514,
-      "updated_at": "2026-12-03T02:47:08+00:00"
+      "updated_at": "2026-12-03T12:05:03+00:00"
     },
     "lolesports/team_players/all": {
-      "bytes": 101342,
+      "bytes": 100056,
       "columns": 5,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "b3ef90c057bf5a732bf3079fecb89701b8bd4c2b40f0a4223773a415b58ef619",
+      "fingerprint": "cbecca405c1cebedff1cbb968128be3768b38ec4ae16e8a9c8742d39ab9d6a04",
       "path": "processed/lolesports/team_players/all.parquet",
-      "rows": 5436,
-      "updated_at": "2026-12-03T02:47:07+00:00"
+      "rows": 5356,
+      "updated_at": "2026-12-03T12:05:02+00:00"
     },
     "lolesports/teams/all": {
       "bytes": 55735,
@@ -99,15 +99,15 @@
     "lolesports/schedule/all": "cd19d37f39a2f1d8d826d502ecdf6d9100a71a9ce4bad7f3e1f0d219b032336d",
     "lolesports/standings_matches/all": "b18dd6da76f9b18f43c0eff084600bc9427680e895832d8c66e882c202329334",
     "lolesports/standings_rankings/all": "91f868b8aeb6d8cd3a12d3f915542c951f0d6efcd80d85e32c7f5dcd28a6ed4d",
-    "lolesports/standings_raw/all": "13ac2b846dd33db12cb1ccfa940ba68b0e8f1def20864301a4c37361da8ce3e0",
-    "lolesports/team_players/all": "b3ef90c057bf5a732bf3079fecb89701b8bd4c2b40f0a4223773a415b58ef619",
+    "lolesports/standings_raw/all": "739ebedd65dc957ebdf1fbde32d3f0d937b67ff82d5d057733d25da7659929d3",
+    "lolesports/team_players/all": "cbecca405c1cebedff1cbb968128be3768b38ec4ae16e8a9c8742d39ab9d6a04",
     "lolesports/teams/all": "7e4e3ce7b94805e11f04fbfed671f80c382d07c527abf3b946aa56e0add41174",
     "lolesports/tournaments/all": "e32b68a793400c2119c04ee54a17c5358b1e4ea7c858e990afdef35b3b8c0b94"
   },
   "source": "lolesports",
   "status": {
-    "last_attempt": "2026-12-03T02:47:08+00:00",
-    "last_success": "2026-12-03T02:47:08+00:00",
+    "last_attempt": "2026-12-03T12:05:03+00:00",
+    "last_success": "2026-12-03T12:05:03+00:00",
     "message": "",
     "status": "ok"
   }
