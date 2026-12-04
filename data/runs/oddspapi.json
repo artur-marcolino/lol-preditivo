@@ -1,10 +1,9 @@
 {
   "status": "partial",
   "written": [
-    "oddspapi/fixtures/all",
     "oddspapi/calls/2026-12"
   ],
-  "unchanged": 0,
+  "unchanged": 1,
   "skipped": 0,
   "errors": [
     "/historical-odds od184001743462164: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462164&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e",
@@ -16,8 +15,8 @@
     "/historical-odds od184001743462156: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462156&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e"
   ],
   "incomplete": false,
-  "started_at": "2026-12-03T12:03:52+00:00",
-  "finished_at": "2026-12-03T12:04:28+00:00",
+  "started_at": "2026-12-04T04:37:33+00:00",
+  "finished_at": "2026-12-04T04:38:09+00:00",
   "minutes": 0.6,
   "full": false,
   "years": null,
