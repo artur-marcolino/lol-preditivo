@@ -1,16 +1,19 @@
 {
   "status": "ok",
-  "written": [],
+  "written": [
+    "leaguepedia_gcd/snapshots/2026",
+    "leaguepedia_gcd/pages/all"
+  ],
   "unchanged": 0,
   "skipped": 0,
   "errors": [],
   "incomplete": false,
   "stats": {
-    "pages_total": 33258,
+    "pages_total": 33263,
     "rate_limit_pauses": 0
   },
-  "started_at": "2026-12-04T04:37:41+00:00",
-  "finished_at": "2026-12-04T04:38:52+00:00",
+  "started_at": "2026-12-04T18:22:43+00:00",
+  "finished_at": "2026-12-04T18:23:56+00:00",
   "minutes": 1.2,
   "full": false,
   "years": null,
