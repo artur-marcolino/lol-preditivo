@@ -2,17 +2,22 @@
   "status": "partial",
   "written": [
     "oddspapi/fixtures/all",
-    "oddspapi/historical_odds_raw/all",
     "oddspapi/calls/2026-12"
   ],
   "unchanged": 0,
   "skipped": 0,
   "errors": [
-    "/historical-odds od184001743462172: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462172&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e"
+    "/historical-odds od184001743462172: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462172&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e",
+    "/historical-odds od184001743462164: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462164&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e",
+    "/historical-odds od184001743462161: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462161&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e",
+    "/historical-odds od184001743462162: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462162&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e",
+    "/historical-odds od184001743462163: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462163&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e",
+    "/historical-odds od184001743462160: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462160&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e",
+    "/historical-odds od184001743462159: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462159&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e"
   ],
   "incomplete": false,
-  "started_at": "2026-12-06T12:16:24+00:00",
-  "finished_at": "2026-12-06T12:17:00+00:00",
+  "started_at": "2026-12-06T18:15:56+00:00",
+  "finished_at": "2026-12-06T18:16:32+00:00",
   "minutes": 0.6,
   "full": false,
   "years": null,
