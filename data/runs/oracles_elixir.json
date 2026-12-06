@@ -1,15 +1,14 @@
 {
-  "status": "deferred",
+  "status": "failed",
   "written": [],
   "unchanged": 0,
   "skipped": 12,
-  "errors": [],
-  "incomplete": false,
-  "deferred": [
-    "2026: cota de download do Google Drive excedida; mantida a cópia baixada em 2026-12-04 04:37 UTC, nova tentativa na próxima coleta"
+  "errors": [
+    "2026: download falhou, versão anterior mantida (drive-usercontent: recebeu HTML em vez de CSV ('Google Drive - Quota exceeded'); drive-uc: recebeu HTML em vez de CSV ('Google Drive - Quota exceeded'); s3-antigo: HTTP 404)"
   ],
-  "started_at": "2026-12-05T18:25:36+00:00",
-  "finished_at": "2026-12-05T18:25:40+00:00",
+  "incomplete": false,
+  "started_at": "2026-12-06T12:16:28+00:00",
+  "finished_at": "2026-12-06T12:16:32+00:00",
   "minutes": 0.1,
   "full": false,
   "years": null,
