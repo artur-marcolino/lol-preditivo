@@ -1,24 +1,24 @@
 {
   "datasets": {
     "pandascore/leagues/all": {
-      "bytes": 54424,
+      "bytes": 54489,
       "columns": 5,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "2ec74a997495565643501287f9a59332ece52df38867f5467735ca2a4cfb7e22",
+      "fingerprint": "45a8c472ddcc9c0c758a960e2cc7e2e3bcc17fdea07d505975dc6cb216e94b56",
       "path": "processed/pandascore/leagues/all.parquet",
       "rows": 136,
-      "updated_at": "2026-11-23T13:19:12+00:00"
+      "updated_at": "2026-12-07T13:54:29+00:00"
     },
     "pandascore/matches_past/all": {
-      "bytes": 12335297,
+      "bytes": 12335658,
       "columns": 26,
-      "date_max": "2026-12-05T19:31:32+00:00",
+      "date_max": "2026-12-06T16:01:25+00:00",
       "date_min": "2014-06-01T14:00:00+00:00",
-      "fingerprint": "9e72ce9ad530e28029c3eddf5edc0b0e93a462d8c4102d73a55adbb37fe6f37f",
+      "fingerprint": "034be71abfd658455d3f5a518b0481f874d48082bcdc8d171f6ab523d8afe266",
       "path": "processed/pandascore/matches_past/all.parquet",
-      "rows": 48042,
-      "updated_at": "2026-12-06T12:16:47+00:00"
+      "rows": 48043,
+      "updated_at": "2026-12-07T14:04:14+00:00"
     },
     "pandascore/matches_upcoming/all": {
       "bytes": 33969,
@@ -31,24 +31,24 @@
       "updated_at": "2026-12-06T18:15:59+00:00"
     },
     "pandascore/players/all": {
-      "bytes": 823484,
+      "bytes": 824418,
       "columns": 11,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "0964eed5024e3f2f16f545e3be79e995e497d96d4ad8e7fbb56bb8ce773b3d44",
+      "fingerprint": "310b84089f2d439cb84981d661565f9859c52e2ab8ace72664b9edab793d44c0",
       "path": "processed/pandascore/players/all.parquet",
-      "rows": 9917,
-      "updated_at": "2026-11-30T23:04:10+00:00"
+      "rows": 9918,
+      "updated_at": "2026-12-07T14:03:51+00:00"
     },
     "pandascore/series/all": {
-      "bytes": 174647,
+      "bytes": 174635,
       "columns": 11,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "486a554fc937878253815febb7f5028873ad1199076469863779f3e5b923ae11",
+      "fingerprint": "c6b50b01ba0a7830e2e51a9b3c2b8918e1040159879e282a2446d00f72acc3fe",
       "path": "processed/pandascore/series/all.parquet",
-      "rows": 871,
-      "updated_at": "2026-11-30T14:04:16+00:00"
+      "rows": 872,
+      "updated_at": "2026-12-07T13:55:02+00:00"
     },
     "pandascore/state/all": {
       "bytes": 1834,
@@ -61,51 +61,51 @@
       "updated_at": "2026-11-16T23:01:25+00:00"
     },
     "pandascore/team_players/all": {
-      "bytes": 36144,
+      "bytes": 36175,
       "columns": 4,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "4bc9b61033d38a2bdfb181f66737328ddc9b44cb259d41e65e93ae69a54989f7",
+      "fingerprint": "cdc452d82eb5c1e1a747009897e289d000572d4fd5955b6a5bc297d5122c1c9d",
       "path": "processed/pandascore/team_players/all.parquet",
-      "rows": 2569,
-      "updated_at": "2026-11-30T22:58:01+00:00"
+      "rows": 2578,
+      "updated_at": "2026-12-07T13:57:41+00:00"
     },
     "pandascore/teams/all": {
-      "bytes": 298919,
+      "bytes": 299590,
       "columns": 7,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "5aca21c26be294e66b5ef4f6ce2eaeec714b0e6b99311c4a102537db5ae2c51c",
+      "fingerprint": "e02de0ddbfbb6d287d690d38ba1d3739040a5578fa7a50bcb74f8f73846c7c24",
       "path": "processed/pandascore/teams/all.parquet",
-      "rows": 1949,
-      "updated_at": "2026-11-30T22:58:01+00:00"
+      "rows": 1952,
+      "updated_at": "2026-12-07T13:57:41+00:00"
     },
     "pandascore/tournaments/all": {
-      "bytes": 7933527,
+      "bytes": 7938412,
       "columns": 16,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "bc333f0c7cb1a64e26a4bb55b2a75cd1b4b754016d8d5976bc86af99f275761e",
+      "fingerprint": "560f697a23273cd135246d08bfe9fbc67f964ed1b482b4caca06627cd0149345",
       "path": "processed/pandascore/tournaments/all.parquet",
-      "rows": 2210,
-      "updated_at": "2026-11-30T22:56:47+00:00"
+      "rows": 2211,
+      "updated_at": "2026-12-07T13:56:28+00:00"
     }
   },
   "published": {
-    "pandascore/leagues/all": "2ec74a997495565643501287f9a59332ece52df38867f5467735ca2a4cfb7e22",
-    "pandascore/matches_past/all": "9e72ce9ad530e28029c3eddf5edc0b0e93a462d8c4102d73a55adbb37fe6f37f",
+    "pandascore/leagues/all": "45a8c472ddcc9c0c758a960e2cc7e2e3bcc17fdea07d505975dc6cb216e94b56",
+    "pandascore/matches_past/all": "034be71abfd658455d3f5a518b0481f874d48082bcdc8d171f6ab523d8afe266",
     "pandascore/matches_upcoming/all": "10a7e876b1142fc57bdff75500672e4301bf32db37ceae980bb295cc9e2ab57a",
-    "pandascore/players/all": "0964eed5024e3f2f16f545e3be79e995e497d96d4ad8e7fbb56bb8ce773b3d44",
-    "pandascore/series/all": "486a554fc937878253815febb7f5028873ad1199076469863779f3e5b923ae11",
+    "pandascore/players/all": "310b84089f2d439cb84981d661565f9859c52e2ab8ace72664b9edab793d44c0",
+    "pandascore/series/all": "c6b50b01ba0a7830e2e51a9b3c2b8918e1040159879e282a2446d00f72acc3fe",
     "pandascore/state/all": "ca65ad72fa7dc00d32f44c58862023b50d4effe6054117408cf21f0f9753c007",
-    "pandascore/team_players/all": "4bc9b61033d38a2bdfb181f66737328ddc9b44cb259d41e65e93ae69a54989f7",
-    "pandascore/teams/all": "5aca21c26be294e66b5ef4f6ce2eaeec714b0e6b99311c4a102537db5ae2c51c",
-    "pandascore/tournaments/all": "bc333f0c7cb1a64e26a4bb55b2a75cd1b4b754016d8d5976bc86af99f275761e"
+    "pandascore/team_players/all": "cdc452d82eb5c1e1a747009897e289d000572d4fd5955b6a5bc297d5122c1c9d",
+    "pandascore/teams/all": "e02de0ddbfbb6d287d690d38ba1d3739040a5578fa7a50bcb74f8f73846c7c24",
+    "pandascore/tournaments/all": "560f697a23273cd135246d08bfe9fbc67f964ed1b482b4caca06627cd0149345"
   },
   "source": "pandascore",
   "status": {
-    "last_attempt": "2026-12-06T18:16:18+00:00",
-    "last_success": "2026-12-06T18:16:18+00:00",
+    "last_attempt": "2026-12-07T14:04:14+00:00",
+    "last_success": "2026-12-07T14:04:14+00:00",
     "message": "",
     "status": "ok"
   }
