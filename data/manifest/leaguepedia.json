@@ -161,14 +161,14 @@
       "updated_at": "2026-11-16T06:21:22+00:00"
     },
     "leaguepedia/MatchSchedule/2026": {
-      "bytes": 725102,
+      "bytes": 725160,
       "columns": 74,
       "date_max": "2026-12-21T18:00:00+00:00",
       "date_min": "2026-01-01T09:00:00+00:00",
-      "fingerprint": "6def6a743fd9e0ab9c47e9d99964a8028c59662811210159d9e58787500ede99",
+      "fingerprint": "2afa98309eb603bae8754e02edcb411a33634f858d53cfad4bceccf1e59e59a3",
       "path": "processed/leaguepedia/MatchSchedule/2026.parquet",
       "rows": 13938,
-      "updated_at": "2026-12-07T13:57:44+00:00"
+      "updated_at": "2026-12-07T23:22:02+00:00"
     },
     "leaguepedia/PicksAndBansS7/2011": {
       "bytes": 24622,
@@ -321,34 +321,34 @@
       "updated_at": "2026-11-16T07:57:42+00:00"
     },
     "leaguepedia/PicksAndBansS7/2026": {
-      "bytes": 746960,
+      "bytes": 747003,
       "columns": 55,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "e3dfd464e4bcbd66dadea6354f9dc9ea89fd935501775046473006b3c6912c54",
+      "fingerprint": "8b95505e2ef75fcc5e6536251b8e0a439cc32fce10c54cf537f908fdccc9ab77",
       "path": "processed/leaguepedia/PicksAndBansS7/2026.parquet",
       "rows": 11301,
-      "updated_at": "2026-12-07T13:58:58+00:00"
+      "updated_at": "2026-12-07T23:23:47+00:00"
     },
     "leaguepedia/PlayerRedirects/all": {
-      "bytes": 1035083,
+      "bytes": 1034939,
       "columns": 4,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "54f821ee63baf118c5b3aa4a1b1ca18461914a14538c8d66933a1a8d18342424",
+      "fingerprint": "9f8fe22b0975014f13a1ebd3fd61cebf8f0b8c8297603a04a1d49bbde7d48b1f",
       "path": "processed/leaguepedia/PlayerRedirects/all.parquet",
-      "rows": 33497,
-      "updated_at": "2026-12-07T13:57:14+00:00"
+      "rows": 33496,
+      "updated_at": "2026-12-07T23:21:04+00:00"
     },
     "leaguepedia/Players/all": {
-      "bytes": 674691,
+      "bytes": 674756,
       "columns": 16,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "86ded08aa82f563b813c494eb0a4b91200ad9f923b9fd58f9e866943d267d87f",
+      "fingerprint": "b07d4cc26ad62278633103a8b22c7a39e1014796cad603f8e47cd14d8dfcf950",
       "path": "processed/leaguepedia/Players/all.parquet",
-      "rows": 20898,
-      "updated_at": "2026-12-07T13:56:06+00:00"
+      "rows": 20897,
+      "updated_at": "2026-12-07T23:19:21+00:00"
     },
     "leaguepedia/RosterChanges/2011": {
       "bytes": 46293,
@@ -501,14 +501,14 @@
       "updated_at": "2026-11-17T04:26:54+00:00"
     },
     "leaguepedia/RosterChanges/2026": {
-      "bytes": 505203,
+      "bytes": 505544,
       "columns": 24,
       "date_max": "2026-12-07T00:00:00+00:00",
       "date_min": "2026-01-01T00:00:00+00:00",
-      "fingerprint": "2fbbe3ed39fb54cbfc53a463d7c8fc5ed418cd6efe2594f1d925c9b1401e93e5",
+      "fingerprint": "9e5d6817760932e056f14738c3460beb263fd6c891b9e2d4dae60e8b19c2ea51",
       "path": "processed/leaguepedia/RosterChanges/2026.parquet",
-      "rows": 16603,
-      "updated_at": "2026-12-07T14:12:05+00:00"
+      "rows": 16617,
+      "updated_at": "2026-12-07T23:37:31+00:00"
     },
     "leaguepedia/ScoreboardGames/2011": {
       "bytes": 43853,
@@ -661,14 +661,14 @@
       "updated_at": "2026-11-16T07:16:55+00:00"
     },
     "leaguepedia/ScoreboardGames/2026": {
-      "bytes": 1448894,
+      "bytes": 1449517,
       "columns": 70,
-      "date_max": "2026-12-06T22:15:00+00:00",
+      "date_max": "2026-12-07T12:49:00+00:00",
       "date_min": "2026-01-01T09:14:00+00:00",
-      "fingerprint": "71b292269e93c7a6d4f44f95cbbd7af039ce5d99403d3318055b8016ada10508",
+      "fingerprint": "258721b46449664c6b63a78b711faec687a8a28bc577d51fe66ac0a6c8aa2b5d",
       "path": "processed/leaguepedia/ScoreboardGames/2026.parquet",
-      "rows": 12636,
-      "updated_at": "2026-12-07T13:58:11+00:00"
+      "rows": 12641,
+      "updated_at": "2026-12-07T23:22:56+00:00"
     },
     "leaguepedia/ScoreboardPlayers/2011": {
       "bytes": 44953,
@@ -821,34 +821,34 @@
       "updated_at": "2026-11-17T01:51:53+00:00"
     },
     "leaguepedia/ScoreboardPlayers/2026": {
-      "bytes": 7388921,
+      "bytes": 7391810,
       "columns": 45,
-      "date_max": "2026-12-06T22:15:00+00:00",
+      "date_max": "2026-12-07T12:49:00+00:00",
       "date_min": "2026-01-01T09:14:00+00:00",
-      "fingerprint": "8255f1dae9c7cd170342d6a56370f8edd5a3f8445b296fd6d31c155bd53f4e32",
+      "fingerprint": "72ddd9f361bcb36fe78f7b22f179259748da468a475d3e50bde3aa7ba9d5c29a",
       "path": "processed/leaguepedia/ScoreboardPlayers/2026.parquet",
-      "rows": 126360,
-      "updated_at": "2026-12-07T14:10:57+00:00"
+      "rows": 126410,
+      "updated_at": "2026-12-07T23:36:23+00:00"
     },
     "leaguepedia/TeamRedirects/all": {
-      "bytes": 100680,
+      "bytes": 100687,
       "columns": 4,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "8a4dca503bac5be0322b79d174f0d0a4c9f05a99afe0daa72b5fbf514705a16e",
+      "fingerprint": "1e1c87199d6d1744f1fc138231a5f3b8495ebefd765a52e76f8da3fa8b21b81c",
       "path": "processed/leaguepedia/TeamRedirects/all.parquet",
       "rows": 5836,
-      "updated_at": "2026-12-07T13:55:23+00:00"
+      "updated_at": "2026-12-07T23:18:38+00:00"
     },
     "leaguepedia/Teams/all": {
-      "bytes": 292036,
+      "bytes": 292039,
       "columns": 24,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "5c3290bc987db4f22810e98991bb2d4b3219d394b3b1ec688e218acc158fe3e9",
+      "fingerprint": "f284828d02ffd293c8e26627402831013d984ebd429d339d883f275e9fe940d9",
       "path": "processed/leaguepedia/Teams/all.parquet",
       "rows": 3587,
-      "updated_at": "2026-12-07T13:55:10+00:00"
+      "updated_at": "2026-12-07T23:18:25+00:00"
     },
     "leaguepedia/TournamentPlayers/2011": {
       "bytes": 30554,
@@ -1001,14 +1001,14 @@
       "updated_at": "2026-11-16T12:14:15+00:00"
     },
     "leaguepedia/TournamentPlayers/2026": {
-      "bytes": 555419,
+      "bytes": 555471,
       "columns": 12,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "905ed43bdf15eaf9fd2aa8bae9bb041eb9927e537a2a87ae1667a262a68b404e",
+      "fingerprint": "8ce0805a3f66ea74f4fb793604545d1bcb165c97e1ac0dfea90da2bd9de425ad",
       "path": "processed/leaguepedia/TournamentPlayers/2026.parquet",
-      "rows": 37756,
-      "updated_at": "2026-12-07T14:00:58+00:00"
+      "rows": 37761,
+      "updated_at": "2026-12-07T23:26:20+00:00"
     },
     "leaguepedia/TournamentResults/2011": {
       "bytes": 47248,
@@ -1161,24 +1161,24 @@
       "updated_at": "2026-11-17T05:06:47+00:00"
     },
     "leaguepedia/TournamentResults/2026": {
-      "bytes": 301456,
+      "bytes": 303018,
       "columns": 29,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "1d38e977b8b439aa623b736f734d4cc224a0aa1d592e116f96b9c256a8e4058f",
+      "fingerprint": "00f52da2c47776c003456d094645d0e029c50ee105f63d0387b98fac23b93081",
       "path": "processed/leaguepedia/TournamentResults/2026.parquet",
-      "rows": 7017,
-      "updated_at": "2026-12-07T14:12:37+00:00"
+      "rows": 7011,
+      "updated_at": "2026-12-07T23:38:03+00:00"
     },
     "leaguepedia/Tournaments/all": {
-      "bytes": 763825,
+      "bytes": 763874,
       "columns": 34,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "fcb40d736e4bd7ea23910eed670aa54b02269cb089a02db1bb9c9763fa052023",
+      "fingerprint": "a2cd70b6adcf55dc2fcc82cbcf199c2a2fbef127a94c7c9cf7014fb4a57972ed",
       "path": "processed/leaguepedia/Tournaments/all.parquet",
       "rows": 10619,
-      "updated_at": "2026-12-07T13:55:01+00:00"
+      "updated_at": "2026-12-07T23:18:16+00:00"
     }
   },
   "published": {
@@ -1198,7 +1198,7 @@
     "leaguepedia/MatchSchedule/2023": "7443be4a49f76e13c8e4e4a96e8fa86596138535f4f417ac528043299264d11a",
     "leaguepedia/MatchSchedule/2024": "866510d93ade12b16c01affd4a0833c5b795cb3d8d9e10cda2fff8ddeb280e53",
     "leaguepedia/MatchSchedule/2025": "afa6e1a98998646a44e60b61796aed0dee28d0fcac90d63e330c0111f1885953",
-    "leaguepedia/MatchSchedule/2026": "6def6a743fd9e0ab9c47e9d99964a8028c59662811210159d9e58787500ede99",
+    "leaguepedia/MatchSchedule/2026": "2afa98309eb603bae8754e02edcb411a33634f858d53cfad4bceccf1e59e59a3",
     "leaguepedia/PicksAndBansS7/2011": "4f0ddfc671fc2fefc890c92ad937df959077989cdb7437cdb5182a9f8d540338",
     "leaguepedia/PicksAndBansS7/2012": "4f0ddfc671fc2fefc890c92ad937df959077989cdb7437cdb5182a9f8d540338",
     "leaguepedia/PicksAndBansS7/2013": "4f0ddfc671fc2fefc890c92ad937df959077989cdb7437cdb5182a9f8d540338",
@@ -1214,9 +1214,9 @@
     "leaguepedia/PicksAndBansS7/2023": "8001cd6278a486ba197c92220c85953f1766e183c171045bd6d033d9e8098963",
     "leaguepedia/PicksAndBansS7/2024": "65a95737e514725d7a8aff604800abb128c8e22c785bb7dbdcf6ef664618cee2",
     "leaguepedia/PicksAndBansS7/2025": "20ad1330a0adb2b47dc13884b1d68e3b465a3190d081d89bf7acff21ae49b9d4",
-    "leaguepedia/PicksAndBansS7/2026": "e3dfd464e4bcbd66dadea6354f9dc9ea89fd935501775046473006b3c6912c54",
-    "leaguepedia/PlayerRedirects/all": "54f821ee63baf118c5b3aa4a1b1ca18461914a14538c8d66933a1a8d18342424",
-    "leaguepedia/Players/all": "86ded08aa82f563b813c494eb0a4b91200ad9f923b9fd58f9e866943d267d87f",
+    "leaguepedia/PicksAndBansS7/2026": "8b95505e2ef75fcc5e6536251b8e0a439cc32fce10c54cf537f908fdccc9ab77",
+    "leaguepedia/PlayerRedirects/all": "9f8fe22b0975014f13a1ebd3fd61cebf8f0b8c8297603a04a1d49bbde7d48b1f",
+    "leaguepedia/Players/all": "b07d4cc26ad62278633103a8b22c7a39e1014796cad603f8e47cd14d8dfcf950",
     "leaguepedia/RosterChanges/2011": "4cbdecdd1930cee9e3fa02e05ca8154e5a961751cf4186578c133e2b86548e23",
     "leaguepedia/RosterChanges/2012": "1301d9e821c1c551befb8e15a84ae226d3f780e758ae4d2f20367b169169ef73",
     "leaguepedia/RosterChanges/2013": "fb00053df4eb6553bc4d01b7e0edf38a3d0f3582e109be0f0295b27f95aba29f",
@@ -1232,7 +1232,7 @@
     "leaguepedia/RosterChanges/2023": "ab1c7a4d6cf7b5b8c502686af387c4f50f7ac6e6631d09957726a63ba37cef84",
     "leaguepedia/RosterChanges/2024": "3c11de53bee25fdd29c0e4e723a4667c1501de0e908fa4493efd5dc45caeac0d",
     "leaguepedia/RosterChanges/2025": "2186c0b9d37578d65a1e6a58b2a617b276e8cfb5fa69da1c70d791777dd3f366",
-    "leaguepedia/RosterChanges/2026": "2fbbe3ed39fb54cbfc53a463d7c8fc5ed418cd6efe2594f1d925c9b1401e93e5",
+    "leaguepedia/RosterChanges/2026": "9e5d6817760932e056f14738c3460beb263fd6c891b9e2d4dae60e8b19c2ea51",
     "leaguepedia/ScoreboardGames/2011": "8bd8b380f579628ddb8da34828820b044f8ce242a2eaf036cd76d10e71acde15",
     "leaguepedia/ScoreboardGames/2012": "58f9c2656601850688172a4ed1c28a3a248df13386f4a040d18a77797ac3a83d",
     "leaguepedia/ScoreboardGames/2013": "8fdb7c5410006992408074613a4d68ec35dfafcccb281a34c7d37a421688a68a",
@@ -1248,7 +1248,7 @@
     "leaguepedia/ScoreboardGames/2023": "c3b9805094bafce50bb3f91d7d80b8ce706b69c45485d5d59d65a3521efd9ec3",
     "leaguepedia/ScoreboardGames/2024": "ba4be44a392cccc268638546355f4d477d52d5f81927164bd06effe5c80e7c85",
     "leaguepedia/ScoreboardGames/2025": "2b5ea795dc80825c0264aff5af145b508d5290423e717a2e068edd98a22cea7a",
-    "leaguepedia/ScoreboardGames/2026": "71b292269e93c7a6d4f44f95cbbd7af039ce5d99403d3318055b8016ada10508",
+    "leaguepedia/ScoreboardGames/2026": "258721b46449664c6b63a78b711faec687a8a28bc577d51fe66ac0a6c8aa2b5d",
     "leaguepedia/ScoreboardPlayers/2011": "41796e08c8898995c7d5328998b58f5f2ea2af9af6e3c39124f9180119ce9b38",
     "leaguepedia/ScoreboardPlayers/2012": "9409fdbd63ab10e2e17b6ef5c3c55dc585d30184b750ed4e0c597da83b5c547b",
     "leaguepedia/ScoreboardPlayers/2013": "325e1ea0fe507bf3d22922e6715011dfb3bf7532044f8a4176fa13526a4e4d57",
@@ -1264,9 +1264,9 @@
     "leaguepedia/ScoreboardPlayers/2023": "1a38566dd91ba76a749b3fafced1c6bac5b6d3d0fe3057e9c3d7cb9dff815238",
     "leaguepedia/ScoreboardPlayers/2024": "f6b5eada5987cd8e90cb79a6b0309b3ec0677b0a5fbd36351773e6c2405c95b7",
     "leaguepedia/ScoreboardPlayers/2025": "3cf3f65f530819fb36ea2e124660671544bfad51efd8550fb46735a77aec8498",
-    "leaguepedia/ScoreboardPlayers/2026": "8255f1dae9c7cd170342d6a56370f8edd5a3f8445b296fd6d31c155bd53f4e32",
-    "leaguepedia/TeamRedirects/all": "8a4dca503bac5be0322b79d174f0d0a4c9f05a99afe0daa72b5fbf514705a16e",
-    "leaguepedia/Teams/all": "5c3290bc987db4f22810e98991bb2d4b3219d394b3b1ec688e218acc158fe3e9",
+    "leaguepedia/ScoreboardPlayers/2026": "72ddd9f361bcb36fe78f7b22f179259748da468a475d3e50bde3aa7ba9d5c29a",
+    "leaguepedia/TeamRedirects/all": "1e1c87199d6d1744f1fc138231a5f3b8495ebefd765a52e76f8da3fa8b21b81c",
+    "leaguepedia/Teams/all": "f284828d02ffd293c8e26627402831013d984ebd429d339d883f275e9fe940d9",
     "leaguepedia/TournamentPlayers/2011": "f4e56227d24c79b45eb3f2222bee9da619e1a71b2d15f5728136c9a602fc8160",
     "leaguepedia/TournamentPlayers/2012": "55565765cdc09718f77768abe470e9cf2eecf992baac588700e69a19f34639f5",
     "leaguepedia/TournamentPlayers/2013": "09b3695487b38c6f2ea06dc69fffdbb3ca23de6451958cbb201aa21533eafdcb",
@@ -1282,7 +1282,7 @@
     "leaguepedia/TournamentPlayers/2023": "5b2a48773febc82afeaabeedeced1e58310d48526d2323eb62800fa46e20e01d",
     "leaguepedia/TournamentPlayers/2024": "463093cefbbcd1082b95e47d342bfa27829d6993b0ddec072b4e37c84b00d627",
     "leaguepedia/TournamentPlayers/2025": "26fb7a09b41b1519293ba2809aaf1e058fe0a8031104f407a0b0cb212592faf4",
-    "leaguepedia/TournamentPlayers/2026": "905ed43bdf15eaf9fd2aa8bae9bb041eb9927e537a2a87ae1667a262a68b404e",
+    "leaguepedia/TournamentPlayers/2026": "8ce0805a3f66ea74f4fb793604545d1bcb165c97e1ac0dfea90da2bd9de425ad",
     "leaguepedia/TournamentResults/2011": "28a6760ccf6102528ec498d452d847b849da093613bc7cb079d6c4d6aabca952",
     "leaguepedia/TournamentResults/2012": "cf27c16cedc94368b1ac723e8d695ecd9c9c368a687c76df853a2e266928ee72",
     "leaguepedia/TournamentResults/2013": "028f95c1293ca84ac35998a0792b3d1fd79407fc0c15915bebe1b28b921f661a",
@@ -1298,13 +1298,13 @@
     "leaguepedia/TournamentResults/2023": "85ce7c533f109a396974f124b3dd7439c001a384a971fedc7097e8771be6b9ad",
     "leaguepedia/TournamentResults/2024": "b91d7906c3812eabe74c0f25ed9894e6b006635d753f0a2873ff298211fc8751",
     "leaguepedia/TournamentResults/2025": "baf0f4c21660ddc1f9219a813fceae231aa904be3865e78eea692bf8de826070",
-    "leaguepedia/TournamentResults/2026": "1d38e977b8b439aa623b736f734d4cc224a0aa1d592e116f96b9c256a8e4058f",
-    "leaguepedia/Tournaments/all": "fcb40d736e4bd7ea23910eed670aa54b02269cb089a02db1bb9c9763fa052023"
+    "leaguepedia/TournamentResults/2026": "00f52da2c47776c003456d094645d0e029c50ee105f63d0387b98fac23b93081",
+    "leaguepedia/Tournaments/all": "a2cd70b6adcf55dc2fcc82cbcf199c2a2fbef127a94c7c9cf7014fb4a57972ed"
   },
   "source": "leaguepedia",
   "status": {
-    "last_attempt": "2026-12-07T14:12:37+00:00",
-    "last_success": "2026-12-07T14:12:37+00:00",
+    "last_attempt": "2026-12-07T23:38:03+00:00",
+    "last_success": "2026-12-07T23:38:03+00:00",
     "message": "",
     "status": "ok"
   }

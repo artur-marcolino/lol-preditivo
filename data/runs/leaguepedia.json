@@ -22,9 +22,9 @@
     "rate_limit_pauses": 1,
     "final_interval_s": 2.0
   },
-  "started_at": "2026-12-07T13:54:33+00:00",
-  "finished_at": "2026-12-07T14:12:37+00:00",
-  "minutes": 18.1,
+  "started_at": "2026-12-07T23:17:47+00:00",
+  "finished_at": "2026-12-07T23:38:03+00:00",
+  "minutes": 20.3,
   "full": false,
   "years": null,
   "max_minutes": 300.0,
