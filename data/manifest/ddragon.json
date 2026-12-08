@@ -1,34 +1,34 @@
 {
   "datasets": {
     "ddragon/champions/all": {
-      "bytes": 168368,
+      "bytes": 168474,
       "columns": 35,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "796472f6a89426875010b37bb4c2b049a2cc692edadaa8fea59e208f847113bc",
+      "fingerprint": "cdabfcbe868a04868e35c869e3fc56a3e10b4c51b13436e095b4173a72d2378a",
       "path": "processed/ddragon/champions/all.parquet",
-      "rows": 47243,
-      "updated_at": "2026-11-18T11:58:51+00:00"
+      "rows": 47416,
+      "updated_at": "2026-12-08T21:35:04+00:00"
     },
     "ddragon/items/all": {
-      "bytes": 295004,
+      "bytes": 297158,
       "columns": 26,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "d25eb52fc40815b186daac6f3a4adbdd15c1d94c0228c21bc336765ae405f1d9",
+      "fingerprint": "a801a3022c8df5ec71bf5a22a2e75fd7a5672127d6bd080961078e4530f19880",
       "path": "processed/ddragon/items/all.parquet",
-      "rows": 107752,
-      "updated_at": "2026-11-18T11:58:51+00:00"
+      "rows": 108615,
+      "updated_at": "2026-12-08T21:35:04+00:00"
     }
   },
   "published": {
-    "ddragon/champions/all": "796472f6a89426875010b37bb4c2b049a2cc692edadaa8fea59e208f847113bc",
-    "ddragon/items/all": "d25eb52fc40815b186daac6f3a4adbdd15c1d94c0228c21bc336765ae405f1d9"
+    "ddragon/champions/all": "cdabfcbe868a04868e35c869e3fc56a3e10b4c51b13436e095b4173a72d2378a",
+    "ddragon/items/all": "a801a3022c8df5ec71bf5a22a2e75fd7a5672127d6bd080961078e4530f19880"
   },
   "source": "ddragon",
   "status": {
-    "last_attempt": "2026-12-08T14:42:48+00:00",
-    "last_success": "2026-12-08T14:42:48+00:00",
+    "last_attempt": "2026-12-08T21:35:04+00:00",
+    "last_success": "2026-12-08T21:35:04+00:00",
     "message": "",
     "status": "ok"
   }
