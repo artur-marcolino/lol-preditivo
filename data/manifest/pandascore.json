@@ -11,24 +11,24 @@
       "updated_at": "2026-12-07T13:54:29+00:00"
     },
     "pandascore/matches_past/all": {
-      "bytes": 12336632,
+      "bytes": 12336629,
       "columns": 26,
       "date_max": "2026-12-08T17:08:07+00:00",
       "date_min": "2014-06-01T14:00:00+00:00",
-      "fingerprint": "d007e42ad93915f7b5d4d5dce8c51ab364cacb6e602590ab91565ea0912f7a70",
+      "fingerprint": "7cb104350dcb18533f2f3184a087beb75b3a8a5090866399ce8f03accef936ef",
       "path": "processed/pandascore/matches_past/all.parquet",
       "rows": 48045,
-      "updated_at": "2026-12-08T21:35:22+00:00"
+      "updated_at": "2026-12-09T17:05:08+00:00"
     },
     "pandascore/matches_upcoming/all": {
       "bytes": 35892,
       "columns": 26,
       "date_max": "2027-02-08T18:15:00+00:00",
       "date_min": "2026-12-11T17:00:00+00:00",
-      "fingerprint": "1305298cc20bfb5b89b1dc1792a76e8c0d7fef896367cfce30cfc79afae11c2f",
+      "fingerprint": "688e8c02dc3b2f07623a8a6eb598dbf033c69b203bf28626ca06a5f2d6a08cc9",
       "path": "processed/pandascore/matches_upcoming/all.parquet",
       "rows": 43,
-      "updated_at": "2026-12-08T21:35:03+00:00"
+      "updated_at": "2026-12-09T17:04:49+00:00"
     },
     "pandascore/players/all": {
       "bytes": 824435,
@@ -93,8 +93,8 @@
   },
   "published": {
     "pandascore/leagues/all": "45a8c472ddcc9c0c758a960e2cc7e2e3bcc17fdea07d505975dc6cb216e94b56",
-    "pandascore/matches_past/all": "d007e42ad93915f7b5d4d5dce8c51ab364cacb6e602590ab91565ea0912f7a70",
-    "pandascore/matches_upcoming/all": "1305298cc20bfb5b89b1dc1792a76e8c0d7fef896367cfce30cfc79afae11c2f",
+    "pandascore/matches_past/all": "7cb104350dcb18533f2f3184a087beb75b3a8a5090866399ce8f03accef936ef",
+    "pandascore/matches_upcoming/all": "688e8c02dc3b2f07623a8a6eb598dbf033c69b203bf28626ca06a5f2d6a08cc9",
     "pandascore/players/all": "78df674c6550d25b0c12eab6bbd056f1a35f4faeb87b2388eb2213362eddb466",
     "pandascore/series/all": "c6b50b01ba0a7830e2e51a9b3c2b8918e1040159879e282a2446d00f72acc3fe",
     "pandascore/state/all": "ca65ad72fa7dc00d32f44c58862023b50d4effe6054117408cf21f0f9753c007",
@@ -104,8 +104,8 @@
   },
   "source": "pandascore",
   "status": {
-    "last_attempt": "2026-12-08T21:35:22+00:00",
-    "last_success": "2026-12-08T21:35:22+00:00",
+    "last_attempt": "2026-12-09T17:05:08+00:00",
+    "last_success": "2026-12-09T17:05:08+00:00",
     "message": "",
     "status": "ok"
   }
