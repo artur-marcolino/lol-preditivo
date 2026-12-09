@@ -1,45 +1,45 @@
 {
   "datasets": {
     "riot_gcd/contracts/all": {
-      "bytes": 35187,
+      "bytes": 35459,
       "columns": 13,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "86dcf1da9ca51f8d5d800fe296439ad3d292dd0d97323a1527d3885ebb3cdb7c",
+      "fingerprint": "6b314c82a6cef12ab1ef5f9455c67aa2a84660791ce1a1820f7d2ef1df21f2d4",
       "path": "processed/riot_gcd/contracts/all.parquet",
-      "rows": 801,
-      "updated_at": "2026-12-08T14:42:52+00:00"
+      "rows": 809,
+      "updated_at": "2026-12-09T17:04:59+00:00"
     },
     "riot_gcd/contracts_history/all": {
-      "bytes": 75319,
+      "bytes": 77372,
       "columns": 14,
-      "date_max": "2026-12-08T00:00:00+00:00",
+      "date_max": "2026-12-09T00:00:00+00:00",
       "date_min": "2026-11-17T00:00:00+00:00",
-      "fingerprint": "ac5876223adb8bec1f2a8af63c16bdcc20ff1e275b293f43fadafa7831dc4565",
+      "fingerprint": "60b1cb3bc60afe5434ea128dc77cd3dc32c5f52aab80fa3017005b6598e5bfab",
       "path": "processed/riot_gcd/contracts_history/all.parquet",
-      "rows": 3374,
-      "updated_at": "2026-12-08T14:42:52+00:00"
+      "rows": 3543,
+      "updated_at": "2026-12-09T17:04:59+00:00"
     },
     "riot_gcd/sheets/all": {
-      "bytes": 2514,
+      "bytes": 2515,
       "columns": 3,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "b08a524ee50042911bc6ade32fcc3b87f54c2912e76aaec7bc343015346c8b1c",
+      "fingerprint": "46b8911e263d595e1dbb07f080125f8c3a54d8434cba5a5c584274c2de539ac4",
       "path": "processed/riot_gcd/sheets/all.parquet",
       "rows": 5,
-      "updated_at": "2026-12-08T14:42:52+00:00"
+      "updated_at": "2026-12-09T17:04:59+00:00"
     }
   },
   "published": {
-    "riot_gcd/contracts/all": "86dcf1da9ca51f8d5d800fe296439ad3d292dd0d97323a1527d3885ebb3cdb7c",
-    "riot_gcd/contracts_history/all": "ac5876223adb8bec1f2a8af63c16bdcc20ff1e275b293f43fadafa7831dc4565",
-    "riot_gcd/sheets/all": "b08a524ee50042911bc6ade32fcc3b87f54c2912e76aaec7bc343015346c8b1c"
+    "riot_gcd/contracts/all": "6b314c82a6cef12ab1ef5f9455c67aa2a84660791ce1a1820f7d2ef1df21f2d4",
+    "riot_gcd/contracts_history/all": "60b1cb3bc60afe5434ea128dc77cd3dc32c5f52aab80fa3017005b6598e5bfab",
+    "riot_gcd/sheets/all": "46b8911e263d595e1dbb07f080125f8c3a54d8434cba5a5c584274c2de539ac4"
   },
   "source": "riot_gcd",
   "status": {
-    "last_attempt": "2026-12-08T21:35:04+00:00",
-    "last_success": "2026-12-08T21:35:04+00:00",
+    "last_attempt": "2026-12-09T17:04:59+00:00",
+    "last_success": "2026-12-09T17:04:59+00:00",
     "message": "",
     "status": "ok"
   }
