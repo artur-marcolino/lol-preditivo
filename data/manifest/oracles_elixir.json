@@ -133,17 +133,17 @@
       "updated_at": "2026-11-16T02:15:02+00:00"
     },
     "oracles_elixir/matches/2026": {
-      "bytes": 20865980,
-      "checked_at": "2026-12-07T23:17:41+00:00",
+      "bytes": 20865978,
+      "checked_at": "2026-12-10T00:23:01+00:00",
       "columns": 165,
       "date_max": "2026-12-06T20:07:22+00:00",
       "date_min": "2026-01-01T09:14:49+00:00",
       "drive_file_id": "1hnpbrUpBMS1TZI7IovfpKeZfWJH1Aptm",
-      "fingerprint": "42f9dba9e09a5efa941386ad12641ebc141f83e07a8dba2d717b059a95418dc6",
+      "fingerprint": "beb0337a42861215a7120452ad400f02cc46dc9a32370f4c17a7390c9754c2b4",
       "path": "processed/oracles_elixir/matches/2026.parquet",
       "rows": 119592,
       "source_file": "2026_LoL_esports_match_data_from_OraclesElixir.csv",
-      "updated_at": "2026-12-07T23:17:41+00:00"
+      "updated_at": "2026-12-10T00:23:01+00:00"
     }
   },
   "published": {
@@ -159,13 +159,13 @@
     "oracles_elixir/matches/2023": "7e67f96194534942ef967ede2465d1137820c6a62574eac5e43c0db8c397932b",
     "oracles_elixir/matches/2024": "b23480cd640fb5985b103bb80e8146efa629034800e68ffa4c2376d2c165a6f3",
     "oracles_elixir/matches/2025": "9aa75b39a0dbc5f93c9cc5addaefea7bdc4bf2152097fd7d8fa142dab805242d",
-    "oracles_elixir/matches/2026": "42f9dba9e09a5efa941386ad12641ebc141f83e07a8dba2d717b059a95418dc6"
+    "oracles_elixir/matches/2026": "beb0337a42861215a7120452ad400f02cc46dc9a32370f4c17a7390c9754c2b4"
   },
   "source": "oracles_elixir",
   "status": {
-    "last_attempt": "2026-12-09T17:04:53+00:00",
-    "last_success": "2026-12-07T23:17:41+00:00",
-    "message": "2026: cota de download do Google Drive excedida; mantida a cópia baixada em 2026-12-07 23:17 UTC, nova tentativa na próxima coleta",
-    "status": "deferred"
+    "last_attempt": "2026-12-10T00:23:01+00:00",
+    "last_success": "2026-12-10T00:23:01+00:00",
+    "message": "",
+    "status": "ok"
   }
 }
