@@ -1,14 +1,14 @@
 {
   "datasets": {
     "leaguepedia_gcd/pages/all": {
-      "bytes": 124329,
+      "bytes": 124363,
       "columns": 5,
-      "date_max": "2026-12-09T00:00:00+00:00",
+      "date_max": "2026-12-10T00:00:00+00:00",
       "date_min": "2018-02-20T00:00:00+00:00",
-      "fingerprint": "7c2cb0af0a6207815b04d3418a5dbf4550588795e5b1dd037f8e1b3d520f1ce9",
+      "fingerprint": "66da9cab834abdf9a94b5fe5ae8adf76bf94c47959427905b790201dae8aa175",
       "path": "processed/leaguepedia_gcd/pages/all.parquet",
-      "rows": 33293,
-      "updated_at": "2026-12-10T18:39:30+00:00"
+      "rows": 33298,
+      "updated_at": "2026-12-11T19:55:55+00:00"
     },
     "leaguepedia_gcd/snapshots/2018": {
       "bytes": 261677,
@@ -91,18 +91,18 @@
       "updated_at": "2026-11-17T00:35:32+00:00"
     },
     "leaguepedia_gcd/snapshots/2026": {
-      "bytes": 377948,
+      "bytes": 378239,
       "columns": 10,
-      "date_max": "2026-12-09T00:00:00+00:00",
+      "date_max": "2026-12-10T00:00:00+00:00",
       "date_min": "2026-01-01T00:00:00+00:00",
-      "fingerprint": "28f408da4f30426b9204d51d006c7728ebed4257d57f917572ffac1b4f941c40",
+      "fingerprint": "39aa58735ceb73c9aef680489b3998cebf3cc358dc093a7ff7a185a4e43a512e",
       "path": "processed/leaguepedia_gcd/snapshots/2026.parquet",
-      "rows": 356439,
-      "updated_at": "2026-12-10T18:39:30+00:00"
+      "rows": 357249,
+      "updated_at": "2026-12-11T19:55:55+00:00"
     }
   },
   "published": {
-    "leaguepedia_gcd/pages/all": "7c2cb0af0a6207815b04d3418a5dbf4550588795e5b1dd037f8e1b3d520f1ce9",
+    "leaguepedia_gcd/pages/all": "66da9cab834abdf9a94b5fe5ae8adf76bf94c47959427905b790201dae8aa175",
     "leaguepedia_gcd/snapshots/2018": "e1e4cba2484889c6ed3c436cd2c0346406880ea3845c7afe54a82c7ab8c001cb",
     "leaguepedia_gcd/snapshots/2019": "abe31bb676e8f405b21860913c3678d1c94654edf865e2586f08385eb26d3d6e",
     "leaguepedia_gcd/snapshots/2020": "f97fa2a583a265cbcf4de20a1c84f55fb20d6fba3e1d09b8922181612adf5dab",
@@ -111,12 +111,12 @@
     "leaguepedia_gcd/snapshots/2023": "6ec2819c6a1433d09ba9b251d3a9d8aca0782f62571a280384e5eb894bb9f877",
     "leaguepedia_gcd/snapshots/2024": "f9495eab4165b0cd4081ddca9c2620640ee9264cba1c3375dba091392b0e968d",
     "leaguepedia_gcd/snapshots/2025": "22b148233c72a7facb9a584d184841921a9652c82e41608d7cbfb39dc1f9bed8",
-    "leaguepedia_gcd/snapshots/2026": "28f408da4f30426b9204d51d006c7728ebed4257d57f917572ffac1b4f941c40"
+    "leaguepedia_gcd/snapshots/2026": "39aa58735ceb73c9aef680489b3998cebf3cc358dc093a7ff7a185a4e43a512e"
   },
   "source": "leaguepedia_gcd",
   "status": {
-    "last_attempt": "2026-12-11T02:55:55+00:00",
-    "last_success": "2026-12-11T02:55:55+00:00",
+    "last_attempt": "2026-12-11T19:55:55+00:00",
+    "last_success": "2026-12-11T19:55:55+00:00",
     "message": "",
     "status": "ok"
   }
