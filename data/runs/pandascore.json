@@ -1,12 +1,15 @@
 {
   "status": "ok",
-  "written": [],
-  "unchanged": 2,
+  "written": [
+    "pandascore/matches_upcoming/all",
+    "pandascore/matches_past/all"
+  ],
+  "unchanged": 0,
   "skipped": 5,
   "errors": [],
   "incomplete": false,
-  "started_at": "2026-12-10T18:38:19+00:00",
-  "finished_at": "2026-12-10T18:38:38+00:00",
+  "started_at": "2026-12-11T02:54:42+00:00",
+  "finished_at": "2026-12-11T02:55:03+00:00",
   "minutes": 0.3,
   "full": false,
   "years": null,
