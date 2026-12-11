@@ -1,14 +1,12 @@
 {
   "status": "ok",
-  "written": [
-    "lolesports/team_players/all"
-  ],
-  "unchanged": 6,
+  "written": [],
+  "unchanged": 7,
   "skipped": 0,
   "errors": [],
   "incomplete": false,
-  "started_at": "2026-12-11T02:54:39+00:00",
-  "finished_at": "2026-12-11T02:55:49+00:00",
+  "started_at": "2026-12-11T19:54:37+00:00",
+  "finished_at": "2026-12-11T19:55:46+00:00",
   "minutes": 1.2,
   "full": false,
   "years": null,
