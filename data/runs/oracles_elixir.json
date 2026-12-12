@@ -1,15 +1,14 @@
 {
-  "status": "deferred",
-  "written": [],
+  "status": "ok",
+  "written": [
+    "oracles_elixir/matches/2026"
+  ],
   "unchanged": 0,
   "skipped": 12,
   "errors": [],
   "incomplete": false,
-  "deferred": [
-    "2026: cota de download do Google Drive excedida; mantida a cópia baixada em 2026-12-11 02:54 UTC, nova tentativa na próxima coleta"
-  ],
-  "started_at": "2026-12-11T19:54:35+00:00",
-  "finished_at": "2026-12-11T19:54:39+00:00",
+  "started_at": "2026-12-12T02:52:06+00:00",
+  "finished_at": "2026-12-12T02:52:09+00:00",
   "minutes": 0.1,
   "full": false,
   "years": null,
