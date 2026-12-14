@@ -71,24 +71,24 @@
       "updated_at": "2026-12-14T01:25:06+00:00"
     },
     "pandascore/teams/all": {
-      "bytes": 299761,
+      "bytes": 299754,
       "columns": 7,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "bafdaf6ccd07a79758e2248bab90f802a2de835833eaa65b6f69135d86ff5a88",
+      "fingerprint": "9ac1eef56be07e62bc1530c6dd09161d349e426f1416f7f7eced1c6901a8cac2",
       "path": "processed/pandascore/teams/all.parquet",
       "rows": 1955,
-      "updated_at": "2026-12-14T01:25:06+00:00"
+      "updated_at": "2026-12-14T19:48:42+00:00"
     },
     "pandascore/tournaments/all": {
-      "bytes": 7943218,
+      "bytes": 7942376,
       "columns": 16,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "f30bb52d38b19bd238bbe9c09ca0b26ac765a50e4fd57c5d22da92568a89135e",
+      "fingerprint": "895dbe6e373e558de8dea9ea5d8b2829cb8728144b764eb9d9a77831fd8f48d5",
       "path": "processed/pandascore/tournaments/all.parquet",
       "rows": 2212,
-      "updated_at": "2026-12-14T01:23:53+00:00"
+      "updated_at": "2026-12-14T19:47:29+00:00"
     }
   },
   "published": {
@@ -99,13 +99,13 @@
     "pandascore/series/all": "dfa3e7cf8fc25d8e41f57ee422c75521062112d8970a721fa81cd1062b17326b",
     "pandascore/state/all": "ca65ad72fa7dc00d32f44c58862023b50d4effe6054117408cf21f0f9753c007",
     "pandascore/team_players/all": "569f1ccea4fb24baf128afa8f10c7548886e2262d8864425d208c0c50be395b6",
-    "pandascore/teams/all": "bafdaf6ccd07a79758e2248bab90f802a2de835833eaa65b6f69135d86ff5a88",
-    "pandascore/tournaments/all": "f30bb52d38b19bd238bbe9c09ca0b26ac765a50e4fd57c5d22da92568a89135e"
+    "pandascore/teams/all": "9ac1eef56be07e62bc1530c6dd09161d349e426f1416f7f7eced1c6901a8cac2",
+    "pandascore/tournaments/all": "895dbe6e373e558de8dea9ea5d8b2829cb8728144b764eb9d9a77831fd8f48d5"
   },
   "source": "pandascore",
   "status": {
-    "last_attempt": "2026-12-14T01:31:40+00:00",
-    "last_success": "2026-12-14T01:31:40+00:00",
+    "last_attempt": "2026-12-14T19:55:15+00:00",
+    "last_success": "2026-12-14T19:55:15+00:00",
     "message": "",
     "status": "ok"
   }
