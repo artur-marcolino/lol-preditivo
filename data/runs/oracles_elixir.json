@@ -1,15 +1,12 @@
 {
-  "status": "deferred",
+  "status": "ok",
   "written": [],
-  "unchanged": 0,
+  "unchanged": 1,
   "skipped": 12,
   "errors": [],
   "incomplete": false,
-  "deferred": [
-    "2026: cota de download do Google Drive excedida; mantida a cópia baixada em 2026-12-13 01:35 UTC, nova tentativa na próxima coleta"
-  ],
-  "started_at": "2026-12-13T18:05:28+00:00",
-  "finished_at": "2026-12-13T18:05:32+00:00",
+  "started_at": "2026-12-14T01:21:48+00:00",
+  "finished_at": "2026-12-14T01:21:51+00:00",
   "minutes": 0.1,
   "full": false,
   "years": null,
