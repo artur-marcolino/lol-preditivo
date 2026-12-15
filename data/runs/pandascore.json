@@ -1,16 +1,16 @@
 {
   "status": "ok",
   "written": [
-    "pandascore/tournaments/all",
-    "pandascore/teams/all"
+    "pandascore/matches_upcoming/all",
+    "pandascore/matches_past/all"
   ],
-  "unchanged": 6,
-  "skipped": 0,
+  "unchanged": 0,
+  "skipped": 5,
   "errors": [],
   "incomplete": false,
-  "started_at": "2026-12-14T19:45:26+00:00",
-  "finished_at": "2026-12-14T19:55:15+00:00",
-  "minutes": 9.8,
+  "started_at": "2026-12-15T07:04:38+00:00",
+  "finished_at": "2026-12-15T07:04:58+00:00",
+  "minutes": 0.3,
   "full": false,
   "years": null,
   "max_minutes": 300.0,
