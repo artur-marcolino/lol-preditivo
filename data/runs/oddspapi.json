@@ -15,8 +15,8 @@
     "/historical-odds od184001743462175: 404 Client Error: Not Found for url: https://api.oddspapi.io/v4/historical-odds?fixtureId=od184001743462175&bookmakers=pinnacle%2Cbet365%2C1xbet&apiKey=d471f6b3-c2f4-47c8-897b-908636244e4e"
   ],
   "incomplete": false,
-  "started_at": "2026-12-16T14:39:27+00:00",
-  "finished_at": "2026-12-16T14:40:03+00:00",
+  "started_at": "2026-12-16T19:39:45+00:00",
+  "finished_at": "2026-12-16T19:40:21+00:00",
   "minutes": 0.6,
   "full": false,
   "years": null,
