@@ -22,14 +22,14 @@
       "updated_at": "2026-11-16T02:15:07+00:00"
     },
     "lolesports/schedule/all": {
-      "bytes": 237009,
+      "bytes": 237681,
       "columns": 21,
       "date_max": "2027-02-21T18:15:00+00:00",
       "date_min": "2024-01-13T16:00:00+00:00",
-      "fingerprint": "1e5163754ad460f859189ff75e98aed868f81129bebcd587513e083f62d15f5f",
+      "fingerprint": "3ef5f8436b7ac299faea3dd7364076813fb8c19ff10500ac40067d2c884c24bf",
       "path": "processed/lolesports/schedule/all.parquet",
-      "rows": 11486,
-      "updated_at": "2026-12-07T23:18:44+00:00"
+      "rows": 11517,
+      "updated_at": "2026-12-17T16:04:58+00:00"
     },
     "lolesports/standings_matches/all": {
       "bytes": 355564,
@@ -62,51 +62,51 @@
       "updated_at": "2026-12-06T18:17:02+00:00"
     },
     "lolesports/team_players/all": {
-      "bytes": 98777,
+      "bytes": 98844,
       "columns": 5,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "3d2eff002c892f5633ad3fa830197c24fd23755a6c8684244cd1ebbae2017635",
+      "fingerprint": "655835b6398901462f023b0be0b4a10f8a8ba0d2e8dc54cdcee56e212031aad8",
       "path": "processed/lolesports/team_players/all.parquet",
-      "rows": 5259,
-      "updated_at": "2026-12-17T10:13:31+00:00"
+      "rows": 5267,
+      "updated_at": "2026-12-17T16:04:59+00:00"
     },
     "lolesports/teams/all": {
-      "bytes": 55739,
+      "bytes": 55781,
       "columns": 7,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "5123d1a0e55c2158e22b90bcfb17606fb3f5bebc6674e5e2785615297e6c8bdb",
+      "fingerprint": "f9c55df78dbd3972940ce98a9a31e0290988cb0771fad41f10aec56c2df0b777",
       "path": "processed/lolesports/teams/all.parquet",
-      "rows": 1587,
-      "updated_at": "2026-12-16T14:40:33+00:00"
+      "rows": 1588,
+      "updated_at": "2026-12-17T16:04:59+00:00"
     },
     "lolesports/tournaments/all": {
-      "bytes": 16265,
+      "bytes": 16322,
       "columns": 6,
       "date_max": "2027-07-31T00:00:00+00:00",
       "date_min": "2011-06-18T00:00:00+00:00",
-      "fingerprint": "4fe5aec26ddf65861562b1648b6b3f8db38209f07c2d6b3d08a21cda9b58969c",
+      "fingerprint": "9f4ee90752e4f5544db4d055dc138689a803213f342b343639b428da6b1a8c31",
       "path": "processed/lolesports/tournaments/all.parquet",
-      "rows": 520,
-      "updated_at": "2026-12-04T04:38:45+00:00"
+      "rows": 521,
+      "updated_at": "2026-12-17T16:04:58+00:00"
     }
   },
   "published": {
     "lolesports/leagues/all": "0bd3d1e634c0fbbec1a0ddd5509cf0e64758331d1f6781ea5565d12765c0c721",
     "lolesports/match_games/all": "f13de4792604a560fe4fdc73fa70d2ec4a08c29d89f79d4c390b55ac98cfdf78",
-    "lolesports/schedule/all": "1e5163754ad460f859189ff75e98aed868f81129bebcd587513e083f62d15f5f",
+    "lolesports/schedule/all": "3ef5f8436b7ac299faea3dd7364076813fb8c19ff10500ac40067d2c884c24bf",
     "lolesports/standings_matches/all": "c156d09fe4233025a57fc51d19297ad39f49ee04e391628dc82f9f7f1b65042f",
     "lolesports/standings_rankings/all": "91f868b8aeb6d8cd3a12d3f915542c951f0d6efcd80d85e32c7f5dcd28a6ed4d",
     "lolesports/standings_raw/all": "ddd9c593c5687ed8f9c476c03573a2e0f2a00624e9cc31799a7192e8ec68a82d",
-    "lolesports/team_players/all": "3d2eff002c892f5633ad3fa830197c24fd23755a6c8684244cd1ebbae2017635",
-    "lolesports/teams/all": "5123d1a0e55c2158e22b90bcfb17606fb3f5bebc6674e5e2785615297e6c8bdb",
-    "lolesports/tournaments/all": "4fe5aec26ddf65861562b1648b6b3f8db38209f07c2d6b3d08a21cda9b58969c"
+    "lolesports/team_players/all": "655835b6398901462f023b0be0b4a10f8a8ba0d2e8dc54cdcee56e212031aad8",
+    "lolesports/teams/all": "f9c55df78dbd3972940ce98a9a31e0290988cb0771fad41f10aec56c2df0b777",
+    "lolesports/tournaments/all": "9f4ee90752e4f5544db4d055dc138689a803213f342b343639b428da6b1a8c31"
   },
   "source": "lolesports",
   "status": {
-    "last_attempt": "2026-12-17T10:13:31+00:00",
-    "last_success": "2026-12-17T10:13:31+00:00",
+    "last_attempt": "2026-12-17T16:04:59+00:00",
+    "last_success": "2026-12-17T16:04:59+00:00",
     "message": "",
     "status": "ok"
   }
