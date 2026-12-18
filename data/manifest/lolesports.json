@@ -62,24 +62,24 @@
       "updated_at": "2026-12-06T18:17:02+00:00"
     },
     "lolesports/team_players/all": {
-      "bytes": 98645,
+      "bytes": 98652,
       "columns": 5,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "29589c64aa7b7144b1c124ce7d05f58dc5519f4a06d96df670e0473f5f6c2da5",
+      "fingerprint": "ebe4349227a4ead3a2d9dc6f9e7b774ab087f874233a169ec2126b4d6aef9ff6",
       "path": "processed/lolesports/team_players/all.parquet",
       "rows": 5260,
-      "updated_at": "2026-12-18T09:54:55+00:00"
+      "updated_at": "2026-12-18T15:59:03+00:00"
     },
     "lolesports/teams/all": {
       "bytes": 55781,
       "columns": 7,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "f9c55df78dbd3972940ce98a9a31e0290988cb0771fad41f10aec56c2df0b777",
+      "fingerprint": "2dbaeed5135b9eaa498c03af97691bc12ae6f2ca6807e7f31a6df32b8f0b03e2",
       "path": "processed/lolesports/teams/all.parquet",
       "rows": 1588,
-      "updated_at": "2026-12-17T16:04:59+00:00"
+      "updated_at": "2026-12-18T15:59:03+00:00"
     },
     "lolesports/tournaments/all": {
       "bytes": 16322,
@@ -99,14 +99,14 @@
     "lolesports/standings_matches/all": "c156d09fe4233025a57fc51d19297ad39f49ee04e391628dc82f9f7f1b65042f",
     "lolesports/standings_rankings/all": "91f868b8aeb6d8cd3a12d3f915542c951f0d6efcd80d85e32c7f5dcd28a6ed4d",
     "lolesports/standings_raw/all": "ddd9c593c5687ed8f9c476c03573a2e0f2a00624e9cc31799a7192e8ec68a82d",
-    "lolesports/team_players/all": "29589c64aa7b7144b1c124ce7d05f58dc5519f4a06d96df670e0473f5f6c2da5",
-    "lolesports/teams/all": "f9c55df78dbd3972940ce98a9a31e0290988cb0771fad41f10aec56c2df0b777",
+    "lolesports/team_players/all": "ebe4349227a4ead3a2d9dc6f9e7b774ab087f874233a169ec2126b4d6aef9ff6",
+    "lolesports/teams/all": "2dbaeed5135b9eaa498c03af97691bc12ae6f2ca6807e7f31a6df32b8f0b03e2",
     "lolesports/tournaments/all": "9f4ee90752e4f5544db4d055dc138689a803213f342b343639b428da6b1a8c31"
   },
   "source": "lolesports",
   "status": {
-    "last_attempt": "2026-12-18T09:54:56+00:00",
-    "last_success": "2026-12-18T09:54:56+00:00",
+    "last_attempt": "2026-12-18T15:59:04+00:00",
+    "last_success": "2026-12-18T15:59:04+00:00",
     "message": "",
     "status": "ok"
   }
