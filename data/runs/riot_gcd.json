@@ -1,17 +1,13 @@
 {
   "status": "ok",
-  "written": [
-    "riot_gcd/contracts/all",
-    "riot_gcd/contracts_history/all",
-    "riot_gcd/sheets/all"
-  ],
-  "unchanged": 0,
+  "written": [],
+  "unchanged": 3,
   "skipped": 0,
   "errors": [],
   "incomplete": false,
-  "started_at": "2026-12-22T17:15:19+00:00",
-  "finished_at": "2026-12-22T17:15:25+00:00",
-  "minutes": 0.1,
+  "started_at": "2026-12-23T10:32:43+00:00",
+  "finished_at": "2026-12-23T10:32:46+00:00",
+  "minutes": 0.0,
   "full": false,
   "years": null,
   "max_minutes": 300.0,
