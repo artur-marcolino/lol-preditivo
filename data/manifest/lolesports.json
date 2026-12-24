@@ -62,14 +62,14 @@
       "updated_at": "2026-12-06T18:17:02+00:00"
     },
     "lolesports/team_players/all": {
-      "bytes": 98719,
+      "bytes": 98788,
       "columns": 5,
       "date_max": null,
       "date_min": null,
-      "fingerprint": "3ade9a39538be3c02f4721a5b79f6157c85d97397b33684cbb6be8895ecb0d40",
+      "fingerprint": "5f20d8683fa79541747977827563e4d5cc49de410482696bbc0ce6dcaa8076b3",
       "path": "processed/lolesports/team_players/all.parquet",
-      "rows": 5268,
-      "updated_at": "2026-12-23T16:53:56+00:00"
+      "rows": 5280,
+      "updated_at": "2026-12-24T10:45:36+00:00"
     },
     "lolesports/teams/all": {
       "bytes": 55740,
@@ -99,14 +99,14 @@
     "lolesports/standings_matches/all": "c156d09fe4233025a57fc51d19297ad39f49ee04e391628dc82f9f7f1b65042f",
     "lolesports/standings_rankings/all": "91f868b8aeb6d8cd3a12d3f915542c951f0d6efcd80d85e32c7f5dcd28a6ed4d",
     "lolesports/standings_raw/all": "ddd9c593c5687ed8f9c476c03573a2e0f2a00624e9cc31799a7192e8ec68a82d",
-    "lolesports/team_players/all": "3ade9a39538be3c02f4721a5b79f6157c85d97397b33684cbb6be8895ecb0d40",
+    "lolesports/team_players/all": "5f20d8683fa79541747977827563e4d5cc49de410482696bbc0ce6dcaa8076b3",
     "lolesports/teams/all": "e767dd34f2c29b31d4738996ce8d4cac41df3bfab96d94e5856159713e3f43ff",
     "lolesports/tournaments/all": "070bb5b7b0dd1862dd2c65df91ba120cb5d46ad981cf01e8e5ddc783b6b84507"
   },
   "source": "lolesports",
   "status": {
-    "last_attempt": "2026-12-23T16:53:57+00:00",
-    "last_success": "2026-12-23T16:53:57+00:00",
+    "last_attempt": "2026-12-24T10:45:37+00:00",
+    "last_success": "2026-12-24T10:45:37+00:00",
     "message": "",
     "status": "ok"
   }

@@ -1,18 +1,14 @@
 {
   "status": "ok",
   "written": [
-    "lolesports/leagues/all",
-    "lolesports/tournaments/all",
-    "lolesports/schedule/all",
-    "lolesports/teams/all",
     "lolesports/team_players/all"
   ],
-  "unchanged": 2,
+  "unchanged": 6,
   "skipped": 0,
   "errors": [],
   "incomplete": false,
-  "started_at": "2026-12-23T16:52:48+00:00",
-  "finished_at": "2026-12-23T16:53:57+00:00",
+  "started_at": "2026-12-24T10:44:26+00:00",
+  "finished_at": "2026-12-24T10:45:37+00:00",
   "minutes": 1.2,
   "full": false,
   "years": null,
