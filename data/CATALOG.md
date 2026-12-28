@@ -1,23 +1,23 @@
 # Catálogo de dados
 
-Gerado automaticamente em 2026-12-27 16:43 UTC a partir de `data/manifest/`. Não edite à mão.
+Gerado automaticamente em 2026-12-28 12:14 UTC a partir de `data/manifest/`. Não edite à mão.
 
 ## Fontes
 
 | Fonte | Status | Última tentativa | Último sucesso | Observação |
 |---|---|---|---|---|
-| ddragon | ok | 2026-12-27T16:38:22+00:00 | 2026-12-27T16:38:22+00:00 |  |
-| esportsbench | ok | 2026-12-27T16:38:33+00:00 | 2026-12-27T16:38:33+00:00 |  |
-| leaguepedia | ok | 2026-12-27T16:42:40+00:00 | 2026-12-27T16:42:40+00:00 |  |
-| leaguepedia_gcd | ok | 2026-12-27T16:39:30+00:00 | 2026-12-27T16:39:30+00:00 |  |
-| lolesports | ok | 2026-12-27T16:39:37+00:00 | 2026-12-27T16:39:37+00:00 |  |
+| ddragon | ok | 2026-12-28T11:58:41+00:00 | 2026-12-28T11:58:41+00:00 |  |
+| esportsbench | ok | 2026-12-28T11:58:41+00:00 | 2026-12-28T11:58:41+00:00 |  |
+| leaguepedia | ok | 2026-12-28T12:13:41+00:00 | 2026-12-28T12:13:41+00:00 |  |
+| leaguepedia_gcd | ok | 2026-12-28T11:59:53+00:00 | 2026-12-28T11:59:53+00:00 |  |
+| lolesports | ok | 2026-12-28T11:59:51+00:00 | 2026-12-28T11:59:51+00:00 |  |
 | lolwiki | falhou | 2026-11-16T04:02:31+00:00 |  | Module:ChampionData/data: api.php: HTTP 403 (<html lang="en"> <head> <title>Request blocked</title> <meta name="viewport" content="width=dev… |
-| meraki | ok | 2026-12-27T16:38:47+00:00 | 2026-12-27T16:38:47+00:00 |  |
-| oddspapi | falhou | 2026-12-27T16:38:19+00:00 | 2026-12-16T19:40:21+00:00 | /fixtures: orçamento de requisições do OddsPapi esgotado |
-| oracles_elixir | falhou | 2026-12-27T16:38:29+00:00 | 2026-12-16T04:33:06+00:00 | 2026: download falhou, versão anterior mantida (drive-usercontent: recebeu HTML em vez de CSV ('Google Drive - Quota exceeded'); drive-uc: r… |
-| pandascore | ok | 2026-12-27T16:38:44+00:00 | 2026-12-27T16:38:44+00:00 |  |
-| pandaskill | ok | 2026-12-27T16:38:21+00:00 | 2026-12-27T16:38:21+00:00 |  |
-| riot_gcd | ok | 2026-12-27T16:38:28+00:00 | 2026-12-27T16:38:28+00:00 |  |
+| meraki | ok | 2026-12-28T11:58:44+00:00 | 2026-12-28T11:58:44+00:00 |  |
+| oddspapi | falhou | 2026-12-28T11:58:38+00:00 | 2026-12-16T19:40:21+00:00 | /fixtures: orçamento de requisições do OddsPapi esgotado |
+| oracles_elixir | falhou | 2026-12-28T11:58:44+00:00 | 2026-12-16T04:33:06+00:00 | 2026: download falhou, versão anterior mantida (drive-usercontent: recebeu HTML em vez de CSV ('Google Drive - Quota exceeded'); drive-uc: r… |
+| pandascore | ok | 2026-12-28T12:08:50+00:00 | 2026-12-28T12:08:50+00:00 |  |
+| pandaskill | ok | 2026-12-28T11:58:45+00:00 | 2026-12-28T11:58:45+00:00 |  |
+| riot_gcd | ok | 2026-12-28T11:58:47+00:00 | 2026-12-28T11:58:47+00:00 |  |
 
 ## Tabelas
 
@@ -27,20 +27,20 @@ Gerado automaticamente em 2026-12-27 16:43 UTC a partir de `data/manifest/`. Nã
 | `raw.dd_items` | ddragon/items | 108,615 | 26 | única | — | 0.3 MB | 2026-12-08T21:35 |
 | `raw.ebench_matches` | esportsbench/matches | 163,653 | 6 | única | 2011-03-14 a 2026-09-30 | 1.9 MB | 2026-11-17T00:18 |
 | `raw.lp_leagues` | leaguepedia/Leagues | 194 | 6 | única | — | 0.0 MB | 2026-11-16T04:18 |
-| `raw.lp_matchschedule` | leaguepedia/MatchSchedule | 174,622 | 74 | 2011–2026 (16) | 2011-03-14 a 2026-12-27 | 9.5 MB | 2026-12-27T16:39 |
+| `raw.lp_matchschedule` | leaguepedia/MatchSchedule | 174,658 | 74 | 2011–2026 (16) | 2011-03-14 a 2026-12-29 | 9.5 MB | 2026-12-28T12:02 |
 | `raw.lp_picksandbanss7` | leaguepedia/PicksAndBansS7 | 99,261 | 55 | 2011–2026 (16) | — | 7.3 MB | 2026-12-21T11:01 |
-| `raw.lp_playerredirects` | leaguepedia/PlayerRedirects | 33,521 | 4 | única | — | 1.0 MB | 2026-12-21T19:30 |
-| `raw.lp_players` | leaguepedia/Players | 20,903 | 16 | única | — | 0.7 MB | 2026-12-21T19:29 |
-| `raw.lp_rosterchanges` | leaguepedia/RosterChanges | 281,921 | 24 | 2011–2026 (16) | 2011-01-01 a 2026-12-27 | 9.3 MB | 2026-12-27T16:42 |
-| `raw.lp_scoreboardgames` | leaguepedia/ScoreboardGames | 139,096 | 70 | 2011–2026 (16) | 2011-06-18 a 2026-12-20 | 18.4 MB | 2026-12-26T10:24 |
-| `raw.lp_scoreboardplayers` | leaguepedia/ScoreboardPlayers | 1,390,960 | 45 | 2011–2026 (16) | 2011-06-18 a 2026-12-20 | 93.0 MB | 2026-12-26T10:26 |
-| `raw.lp_teamredirects` | leaguepedia/TeamRedirects | 5,842 | 4 | única | — | 0.1 MB | 2026-12-21T19:28 |
-| `raw.lp_teams` | leaguepedia/Teams | 3,588 | 24 | única | — | 0.3 MB | 2026-12-21T19:28 |
-| `raw.lp_tournamentplayers` | leaguepedia/TournamentPlayers | 454,667 | 12 | 2011–2026 (16) | — | 6.9 MB | 2026-12-27T16:42 |
-| `raw.lp_tournamentresults` | leaguepedia/TournamentResults | 96,459 | 29 | 2011–2026 (16) | — | 4.4 MB | 2026-12-27T16:42 |
-| `raw.lp_tournaments` | leaguepedia/Tournaments | 10,652 | 34 | única | — | 0.8 MB | 2026-12-27T16:38 |
-| `raw.lpgcd_pages` | leaguepedia_gcd/pages | 33,378 | 5 | única | 2018-02-20 a 2026-12-26 | 0.1 MB | 2026-12-27T10:35 |
-| `raw.lpgcd_snapshots` | leaguepedia_gcd/snapshots | 4,077,902 | 10 | 2018–2026 (9) | 2018-02-20 a 2026-12-26 | 4.0 MB | 2026-12-27T10:35 |
+| `raw.lp_playerredirects` | leaguepedia/PlayerRedirects | 33,530 | 4 | única | — | 1.0 MB | 2026-12-28T12:01 |
+| `raw.lp_players` | leaguepedia/Players | 20,909 | 16 | única | — | 0.7 MB | 2026-12-28T12:00 |
+| `raw.lp_rosterchanges` | leaguepedia/RosterChanges | 282,009 | 24 | 2011–2026 (16) | 2011-01-01 a 2026-12-27 | 9.3 MB | 2026-12-28T12:13 |
+| `raw.lp_scoreboardgames` | leaguepedia/ScoreboardGames | 139,104 | 70 | 2011–2026 (16) | 2011-06-18 a 2026-12-27 | 18.4 MB | 2026-12-28T12:02 |
+| `raw.lp_scoreboardplayers` | leaguepedia/ScoreboardPlayers | 1,391,040 | 45 | 2011–2026 (16) | 2011-06-18 a 2026-12-27 | 93.0 MB | 2026-12-28T12:12 |
+| `raw.lp_teamredirects` | leaguepedia/TeamRedirects | 5,844 | 4 | única | — | 0.1 MB | 2026-12-28T11:59 |
+| `raw.lp_teams` | leaguepedia/Teams | 3,589 | 24 | única | — | 0.3 MB | 2026-12-28T11:59 |
+| `raw.lp_tournamentplayers` | leaguepedia/TournamentPlayers | 454,677 | 12 | 2011–2026 (16) | — | 6.9 MB | 2026-12-28T12:04 |
+| `raw.lp_tournamentresults` | leaguepedia/TournamentResults | 96,459 | 29 | 2011–2026 (16) | — | 4.4 MB | 2026-12-28T12:13 |
+| `raw.lp_tournaments` | leaguepedia/Tournaments | 10,654 | 34 | única | — | 0.8 MB | 2026-12-28T11:59 |
+| `raw.lpgcd_pages` | leaguepedia_gcd/pages | 33,383 | 5 | única | 2018-02-20 a 2026-12-27 | 0.1 MB | 2026-12-28T11:59 |
+| `raw.lpgcd_snapshots` | leaguepedia_gcd/snapshots | 4,078,756 | 10 | 2018–2026 (9) | 2018-02-20 a 2026-12-27 | 4.0 MB | 2026-12-28T11:59 |
 | `raw.les_leagues` | lolesports/leagues | 52 | 7 | única | — | 0.0 MB | 2026-12-23T16:52 |
 | `raw.les_match_games` | lolesports/match_games | 28,100 | 10 | única | — | 0.4 MB | 2026-11-16T02:15 |
 | `raw.les_schedule` | lolesports/schedule | 11,517 | 21 | única | 2024-01-13 a 2027-02-21 | 0.2 MB | 2026-12-23T16:53 |
@@ -58,15 +58,15 @@ Gerado automaticamente em 2026-12-27 16:43 UTC a partir de `data/manifest/`. Nã
 | `raw.odds_fixtures` | oddspapi/fixtures | 51 | 14 | única | 2026-11-14 a 2026-12-13 | 0.0 MB | 2026-12-14T01:21 |
 | `raw.odds_historical_odds_raw` | oddspapi/historical_odds_raw | 9 | 4 | única | 2026-11-16 a 2026-12-14 | 0.3 MB | 2026-12-14T01:22 |
 | `raw.oe_matches` | oracles_elixir/matches | 1,238,232 | 165 | 2014–2026 (13) | 2014-01-14 a 2026-12-06 | 205.5 MB | 2026-12-12T02:52 |
-| `raw.ps_leagues` | pandascore/leagues | 137 | 5 | única | — | 0.1 MB | 2026-12-21T10:57 |
-| `raw.ps_matches_past` | pandascore/matches_past | 48,047 | 26 | única | 2014-06-01 a 2026-12-13 | 12.3 MB | 2026-12-27T10:34 |
-| `raw.ps_matches_upcoming` | pandascore/matches_upcoming | 45 | 26 | única | 2027-01-15 a 2027-02-21 | 0.0 MB | 2026-12-26T10:23 |
-| `raw.ps_players` | pandascore/players | 9,925 | 11 | única | — | 0.8 MB | 2026-12-21T19:37 |
-| `raw.ps_series` | pandascore/series | 873 | 11 | única | — | 0.2 MB | 2026-12-21T10:57 |
+| `raw.ps_leagues` | pandascore/leagues | 137 | 5 | única | — | 0.1 MB | 2026-12-28T11:59 |
+| `raw.ps_matches_past` | pandascore/matches_past | 48,047 | 26 | única | 2014-06-01 a 2026-12-13 | 12.3 MB | 2026-12-28T12:08 |
+| `raw.ps_matches_upcoming` | pandascore/matches_upcoming | 76 | 26 | única | 2027-01-15 a 2027-02-21 | 0.0 MB | 2026-12-28T12:08 |
+| `raw.ps_players` | pandascore/players | 9,935 | 11 | única | — | 0.8 MB | 2026-12-28T12:08 |
+| `raw.ps_series` | pandascore/series | 876 | 11 | única | — | 0.2 MB | 2026-12-28T11:59 |
 | `raw.ps_state` | pandascore/state | 1 | 2 | única | — | 0.0 MB | 2026-11-16T23:01 |
-| `raw.ps_team_players` | pandascore/team_players | 2,594 | 4 | única | — | 0.0 MB | 2026-12-21T19:30 |
-| `raw.ps_teams` | pandascore/teams | 1,956 | 7 | única | — | 0.3 MB | 2026-12-21T19:30 |
-| `raw.ps_tournaments` | pandascore/tournaments | 2,212 | 16 | única | — | 7.9 MB | 2026-12-21T19:29 |
+| `raw.ps_team_players` | pandascore/team_players | 2,617 | 4 | única | — | 0.0 MB | 2026-12-28T12:02 |
+| `raw.ps_teams` | pandascore/teams | 1,959 | 7 | única | — | 0.3 MB | 2026-12-28T12:02 |
+| `raw.ps_tournaments` | pandascore/tournaments | 2,217 | 16 | única | — | 8.0 MB | 2026-12-28T12:01 |
 | `raw.pskill_game_events` | pandaskill/game_events | 1,884,740 | 8 | única | — | 14.5 MB | 2026-11-17T00:18 |
 | `raw.pskill_game_metadata` | pandaskill/game_metadata | 37,459 | 9 | única | 2019-09-15 a 2024-09-14 | 0.6 MB | 2026-11-17T00:17 |
 | `raw.pskill_game_players_stats` | pandaskill/game_players_stats | 374,554 | 28 | única | — | 9.3 MB | 2026-11-17T00:18 |
@@ -76,4 +76,4 @@ Gerado automaticamente em 2026-12-27 16:43 UTC a partir de `data/manifest/`. Nã
 | `raw.gcd_contracts_history` | riot_gcd/contracts_history | 5,017 | 14 | única | 2026-11-17 a 2026-12-22 | 0.1 MB | 2026-12-22T17:15 |
 | `raw.gcd_sheets` | riot_gcd/sheets | 5 | 3 | única | — | 0.0 MB | 2026-12-22T17:15 |
 
-**Total:** 11,584,382 linhas, 453.6 MB em Parquet.
+**Total:** 11,585,558 linhas, 453.7 MB em Parquet.
