@@ -3,13 +3,11 @@
   "written": [
     "leaguepedia/Tournaments/all",
     "leaguepedia/MatchSchedule/2026",
-    "leaguepedia/ScoreboardGames/2026",
     "leaguepedia/TournamentPlayers/2026",
-    "leaguepedia/ScoreboardPlayers/2026",
     "leaguepedia/RosterChanges/2026",
     "leaguepedia/TournamentResults/2026"
   ],
-  "unchanged": 2,
+  "unchanged": 4,
   "skipped": 109,
   "errors": [],
   "incomplete": false,
@@ -17,8 +15,8 @@
     "rate_limit_pauses": 0,
     "final_interval_s": 1.0
   },
-  "started_at": "2026-12-29T11:23:44+00:00",
-  "finished_at": "2026-12-29T11:26:32+00:00",
+  "started_at": "2026-12-29T17:32:56+00:00",
+  "finished_at": "2026-12-29T17:35:45+00:00",
   "minutes": 2.8,
   "full": false,
   "years": null,
