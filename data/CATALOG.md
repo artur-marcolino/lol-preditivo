@@ -1,6 +1,6 @@
 # Catálogo de dados
 
-Gerado automaticamente em 2026-12-30 21:45 UTC a partir de `data/manifest/`. Não edite à mão.
+Gerado automaticamente em 2026-12-31 11:20 UTC a partir de `data/manifest/`. Não edite à mão.
 
 ## Fontes
 
